@@ -5,7 +5,7 @@ The goal is money: leads and sales for Grey PC. Traffic only counts when it turn
 Where this file conflicts with METHODOLOGY.md, this file wins.
 
 Sources: Search Console and GA4 via Site Kit (wp-admin), WooCommerce orders, 2026-06-20 to
-2026-09-24. Last refreshed: 2026-11-01 (monthly review of the August cohort). The monthly review (section 7) refreshes it.
+2026-09-24. Last refreshed: 2026-12-01 (monthly review of the September cohort). The monthly review (section 7) refreshes it.
 
 ---
 
@@ -31,6 +31,15 @@ Sources: Search Console and GA4 via Site Kit (wp-admin), WooCommerce orders, 202
 - **A Bahrain tag does not rescue a generic topic.** Gaming headset, gaming mouse, home office
   PC, student build, high-end build and "1440p gaming PC build for Bahrain" got 0-5 clicks and
   no leads, and were retired. Local pages that win carry a BHD budget, a price or a named product.
+- **December review (September cohort, 6 posts, 90 days to 30 Nov):** "RTX 5080 price in Bahrain"
+is the best lead page the blog has produced: 48 sessions, 9 form submits, 2 add-to-carts, 42 clicks.
+Named product + "price in Bahrain" is the formula - keep it the backbone of the local slots.
+"Best 1440p monitor in Bahrain" earned 1 lead on 4 clicks. "RTX 5090 vs RTX 5080" brought reach
+(42 clicks, 9,229 impressions) but no leads.
+- **Other-country pages earn nothing.** "Best gaming PC build in Dubai" got 1 click and 0 leads from
+403 impressions. Grey PC sells in Bahrain; do not plan Dubai, Saudi, Qatar or Kuwait topics.
+- **Venue or setup topics without a product fail.** "Esports and LAN cafe PC setup in Bahrain": 0 clicks,
+0 leads in 90 days.
 - **Heat sells.** Air cooler vs AIO for Bahrain (2 leads) and case airflow for hot climates
   (1 add-to-cart) - cooling for Gulf heat is a proven local lead angle.
 
@@ -126,6 +135,9 @@ explains how pages get found; section 0 decides what is worth writing.
 8. **Include 1-2 heat/cooling topics a month** that name a product (AIO vs air for a named CPU,
    airflow cases) - proven lead earners in the Gulf climate.
 
+9. **Do not localise to other countries** (Dubai, Saudi, Qatar, Kuwait). They got neither traffic nor
+leads (section 0). Local means Bahrain.
+
 ## 5. Rules for writing
 
 1. **seo_title: lead with the product names as people search them, then the question.** Keep
@@ -162,6 +174,7 @@ June's posts), because new pages take 2-3 months to rank - "RTX 5080 vs RX 9070 
    CTA placement) and update sections 0-5 of this file with anything new. Refresh the tables.
 3. **Retire the worst 10**, but never a post with any lead or add-to-cart, or with 20+ Search
    Console clicks in the last 90 days. If fewer than 10 qualify, retire fewer and say so.
+Keep-top-10 wins over retire-worst-10: a cohort of 10 or fewer posts retires nothing.
    To retire: move the post to Trash in WordPress (REST DELETE without force - never empty the
    trash), remove its entry from manifest.json so the auto-publisher cannot re-sync it, and set
    its calendar.json status to "retired". The article JSON stays in the repo, so any post can be
