@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -682,6 +682,11 @@
       "id": "2026-12-07-ryzen-7-9700x-price-in-bahrain-2026-is-it-the-smart-buy",
       "url": "2026-12-07-ryzen-7-9700x-price-in-bahrain-2026-is-it-the-smart-buy.json",
       "publish_date": "2026-12-07"
+    },
+    {
+      "id": "2026-12-08-arc-b580-vs-rtx-5060-best-budget-gpu-in-2026",
+      "url": "2026-12-08-arc-b580-vs-rtx-5060-best-budget-gpu-in-2026.json",
+      "publish_date": "2026-12-08"
     }
   ]
 }
