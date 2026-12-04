@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -687,6 +687,11 @@
       "id": "2026-12-08-arc-b580-vs-rtx-5060-best-budget-gpu-in-2026",
       "url": "2026-12-08-arc-b580-vs-rtx-5060-best-budget-gpu-in-2026.json",
       "publish_date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-09-video-editing-pc-price-in-bahrain-2026-davinci-and-premiere-builds",
+      "url": "2026-12-09-video-editing-pc-price-in-bahrain-2026-davinci-and-premiere-builds.json",
+      "publish_date": "2026-12-09"
     }
   ]
 }
