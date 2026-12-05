@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -692,6 +692,11 @@
       "id": "2026-12-09-video-editing-pc-price-in-bahrain-2026-davinci-and-premiere-builds",
       "url": "2026-12-09-video-editing-pc-price-in-bahrain-2026-davinci-and-premiere-builds.json",
       "publish_date": "2026-12-09"
+    },
+    {
+      "id": "2026-12-10-how-to-check-cpu-and-gpu-temperatures-and-what-is-too-hot",
+      "url": "2026-12-10-how-to-check-cpu-and-gpu-temperatures-and-what-is-too-hot.json",
+      "publish_date": "2026-12-10"
     }
   ]
 }
