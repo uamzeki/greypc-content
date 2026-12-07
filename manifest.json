@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -702,6 +702,16 @@
       "id": "2026-12-13-rtx-5070-ti-gaming-pc-price-in-bahrain-2026",
       "url": "2026-12-13-rtx-5070-ti-gaming-pc-price-in-bahrain-2026.json",
       "publish_date": "2026-12-13"
+    },
+    {
+      "id": "2026-12-14-rpcs3-pc-build-2026-best-hardware-for-ps3-emulation",
+      "url": "2026-12-14-rpcs3-pc-build-2026-best-hardware-for-ps3-emulation.json",
+      "publish_date": "2026-12-14"
+    },
+    {
+      "id": "2026-12-15-arctic-liquid-freezer-iii-vs-noctua-nh-d15-g2-for-bahrain-s-heat",
+      "url": "2026-12-15-arctic-liquid-freezer-iii-vs-noctua-nh-d15-g2-for-bahrain-s-heat.json",
+      "publish_date": "2026-12-15"
     }
   ]
 }
