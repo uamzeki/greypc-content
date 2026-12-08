@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -712,6 +712,11 @@
       "id": "2026-12-15-arctic-liquid-freezer-iii-vs-noctua-nh-d15-g2-for-bahrain-s-heat",
       "url": "2026-12-15-arctic-liquid-freezer-iii-vs-noctua-nh-d15-g2-for-bahrain-s-heat.json",
       "publish_date": "2026-12-15"
+    },
+    {
+      "id": "2026-12-12-ryzen-9-9950x-vs-9950x3d-which-for-work-and-gaming-in-2026",
+      "url": "2026-12-12-ryzen-9-9950x-vs-9950x3d-which-for-work-and-gaming-in-2026.json",
+      "publish_date": "2026-12-12"
     }
   ]
 }
