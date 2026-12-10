@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -722,6 +722,11 @@
       "id": "2026-12-11-gaming-pc-under-900-bhd-in-bahrain-2026-best-build",
       "url": "2026-12-11-gaming-pc-under-900-bhd-in-bahrain-2026-best-build.json",
       "publish_date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-16-32gb-vs-64gb-ddr5-price-in-bahrain-how-much-ram-to-buy",
+      "url": "2026-12-16-32gb-vs-64gb-ddr5-price-in-bahrain-how-much-ram-to-buy.json",
+      "publish_date": "2026-12-16"
     }
   ]
 }
