@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -727,6 +727,11 @@
       "id": "2026-12-16-32gb-vs-64gb-ddr5-price-in-bahrain-how-much-ram-to-buy",
       "url": "2026-12-16-32gb-vs-64gb-ddr5-price-in-bahrain-how-much-ram-to-buy.json",
       "publish_date": "2026-12-16"
+    },
+    {
+      "id": "2026-12-17-how-to-install-windows-11-on-a-new-pc-build",
+      "url": "2026-12-17-how-to-install-windows-11-on-a-new-pc-build.json",
+      "publish_date": "2026-12-17"
     }
   ]
 }
