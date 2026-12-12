@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -732,6 +732,11 @@
       "id": "2026-12-17-how-to-install-windows-11-on-a-new-pc-build",
       "url": "2026-12-17-how-to-install-windows-11-on-a-new-pc-build.json",
       "publish_date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-18-rtx-5090-gaming-pc-price-in-bahrain-2026",
+      "url": "2026-12-18-rtx-5090-gaming-pc-price-in-bahrain-2026.json",
+      "publish_date": "2026-12-18"
     }
   ]
 }
