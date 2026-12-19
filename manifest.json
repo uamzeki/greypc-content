@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -757,6 +757,16 @@
       "id": "2026-12-23-battlefield-6-pc-build-2026-high-fps-at-1440p",
       "url": "2026-12-23-battlefield-6-pc-build-2026-high-fps-at-1440p.json",
       "publish_date": "2026-12-23"
+    },
+    {
+      "id": "2026-12-24-streaming-pc-price-in-bahrain-2026-single-pc-twitch-builds",
+      "url": "2026-12-24-streaming-pc-price-in-bahrain-2026-single-pc-twitch-builds.json",
+      "publish_date": "2026-12-24"
+    },
+    {
+      "id": "2026-12-25-rtx-5060-ti-16gb-vs-8gb-is-the-extra-vram-worth-it",
+      "url": "2026-12-25-rtx-5060-ti-16gb-vs-8gb-is-the-extra-vram-worth-it.json",
+      "publish_date": "2026-12-25"
     }
   ]
 }
