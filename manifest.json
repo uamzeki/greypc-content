@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -767,6 +767,11 @@
       "id": "2026-12-25-rtx-5060-ti-16gb-vs-8gb-is-the-extra-vram-worth-it",
       "url": "2026-12-25-rtx-5060-ti-16gb-vs-8gb-is-the-extra-vram-worth-it.json",
       "publish_date": "2026-12-25"
+    },
+    {
+      "id": "2026-12-27-how-to-enable-resizable-bar-on-am5-and-intel",
+      "url": "2026-12-27-how-to-enable-resizable-bar-on-am5-and-intel.json",
+      "publish_date": "2026-12-27"
     }
   ]
 }
