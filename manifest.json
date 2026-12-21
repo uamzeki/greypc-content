@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -772,6 +772,11 @@
       "id": "2026-12-27-how-to-enable-resizable-bar-on-am5-and-intel",
       "url": "2026-12-27-how-to-enable-resizable-bar-on-am5-and-intel.json",
       "publish_date": "2026-12-27"
+    },
+    {
+      "id": "2026-12-20-graphics-card-price-in-bahrain-2026-every-tier-compared",
+      "url": "2026-12-20-graphics-card-price-in-bahrain-2026-every-tier-compared.json",
+      "publish_date": "2026-12-20"
     }
   ]
 }
