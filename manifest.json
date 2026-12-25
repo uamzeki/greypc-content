@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -792,6 +792,11 @@
       "id": "2026-12-26-pc-case-price-in-bahrain-2026-best-airflow-cases-by-budget",
       "url": "2026-12-26-pc-case-price-in-bahrain-2026-best-airflow-cases-by-budget.json",
       "publish_date": "2026-12-26"
+    },
+    {
+      "id": "2026-12-30-pc-upgrade-cost-in-bahrain-gpu-cpu-or-full-rebuild",
+      "url": "2026-12-30-pc-upgrade-cost-in-bahrain-gpu-cpu-or-full-rebuild.json",
+      "publish_date": "2026-12-30"
     }
   ]
 }
