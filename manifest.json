@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -802,6 +802,16 @@
       "id": "2027-01-01-rtx-5070-gaming-pc-price-in-bahrain-2026-full-build-costs",
       "url": "2027-01-01-rtx-5070-gaming-pc-price-in-bahrain-2026-full-build-costs.json",
       "publish_date": "2027-01-01"
+    },
+    {
+      "id": "2026-12-31-gaming-pc-under-1200-bhd-in-bahrain-2026-best-build",
+      "url": "2026-12-31-gaming-pc-under-1200-bhd-in-bahrain-2026-best-build.json",
+      "publish_date": "2026-12-31"
+    },
+    {
+      "id": "2027-01-02-rtx-5070-vs-rx-9070-which-1440p-gpu-to-buy-in-2026",
+      "url": "2027-01-02-rtx-5070-vs-rx-9070-which-1440p-gpu-to-buy-in-2026.json",
+      "publish_date": "2027-01-02"
     }
   ]
 }
