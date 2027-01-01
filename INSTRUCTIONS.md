@@ -5,7 +5,7 @@ The goal is money: leads and sales for Grey PC. Traffic only counts when it turn
 Where this file conflicts with METHODOLOGY.md, this file wins.
 
 Sources: Search Console and GA4 via Site Kit (wp-admin), WooCommerce orders, 2026-06-20 to
-2026-09-24. Last refreshed: 2026-12-01 (monthly review of the September cohort). The monthly review (section 7) refreshes it.
+2026-09-24. Last refreshed: 2027-01-01 (monthly review of the October cohort). The monthly review (section 7) refreshes it.
 
 ---
 
@@ -40,6 +40,17 @@ Named product + "price in Bahrain" is the formula - keep it the backbone of the 
 403 impressions. Grey PC sells in Bahrain; do not plan Dubai, Saudi, Qatar or Kuwait topics.
 - **Venue or setup topics without a product fail.** "Esports and LAN cafe PC setup in Bahrain": 0 clicks,
 0 leads in 90 days.
+- **January review (October cohort, 31 posts, 90 days to 31 Dec):** GPU "price in Bahrain" pages
+are the lead engine. RTX 5070 price (21 form submits, 57 clicks), RTX 5070 Ti price (11), RTX 5080
+price (9), RX 9070 XT price (5), RTX 5090 price and RTX 5060 Ti price - six GPU price pages made
+about 47 of the cohort's 54 form submits. Gaming laptop, NVMe SSD and 9800X3D price pages added 1 lead each.
+- **Reach winners were global named-software/game pages:** "AMD Adrenalin best settings" (146 clicks,
+2 leads) and "Best PC build for CS2 high FPS" (130 clicks, 1 lead) - the settings and game-FPS shapes hold.
+- **Price intent does not rescue a minor category.** Gaming speakers, streaming microphone, external
+SSD, budget CPU cooler and AIO cooler price pages got 0-2 clicks and no leads and were retired.
+"Custom workstation PC price in Bahrain" got 0 clicks and 0 leads - workstation price pages are unproven.
+- **Informational heat and niche builds failed:** "How to fix a PC that overheats in Gulf heat" (1 click),
+NAS build, Kuwait LAN cafe and Qatar workstation pages all earned nothing.
 - **Heat sells.** Air cooler vs AIO for Bahrain (2 leads) and case airflow for hot climates
   (1 add-to-cart) - cooling for Gulf heat is a proven local lead angle.
 
@@ -132,11 +143,16 @@ explains how pages get found; section 0 decides what is worth writing.
    "best 4K monitor in Bahrain" convert; "1440p gaming PC build for Bahrain" and generic
    accessory roundups (headset, mouse, chair) got nothing. Skip accessory topics unless they
    name a specific model.
+   Component price pages convert for GPUs first (the strongest), then CPUs, RAM, SSDs and laptops;
+   speakers, microphones, external drives and cooler price roundups do not, even with "price in Bahrain".
 8. **Include 1-2 heat/cooling topics a month** that name a product (AIO vs air for a named CPU,
-   airflow cases) - proven lead earners in the Gulf climate.
+   airflow cases) - proven lead earners in the Gulf climate. Keep them as buying decisions for a named
+   CPU or case; "how to fix overheating" style how-tos and cooler price roundups earned nothing.
 
 9. **Do not localise to other countries** (Dubai, Saudi, Qatar, Kuwait). They got neither traffic nor
 leads (section 0). Local means Bahrain.
+10. **GPU price in Bahrain is the backbone.** Give every current GPU its own "[GPU] price in Bahrain"
+   page and a "[GPU] gaming PC price in Bahrain" sibling before adding new local categories.
 
 ## 5. Rules for writing
 
