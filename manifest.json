@@ -1,6 +1,6 @@
 {
   "feed": "Grey PC content feed",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "base_url": "https://raw.githubusercontent.com/uamzeki/greypc-content/main/articles/",
   "articles": [
     {
@@ -782,6 +782,11 @@
       "id": "2027-01-07-ryzen-7-9800x3d-gaming-pc-price-in-bahrain-2026-builds-by-budget",
       "url": "2027-01-07-ryzen-7-9800x3d-gaming-pc-price-in-bahrain-2026-builds-by-budget.json",
       "publish_date": "2027-01-07"
+    },
+    {
+      "id": "2027-01-08-best-aio-cooler-for-core-ultra-9-285k-in-2026",
+      "url": "2027-01-08-best-aio-cooler-for-core-ultra-9-285k-in-2026.json",
+      "publish_date": "2027-01-08"
     }
   ]
 }
